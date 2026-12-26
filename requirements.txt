@@ -1,0 +1,4 @@
+stereopy
+pandas
+matplotlib
+jupyter
